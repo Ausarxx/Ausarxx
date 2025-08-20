@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="gif2.gif" alt="Animated GIF" width="700">
+</div>
+
 <h1 align="center">Hi 👋, I'm Rogin John Lluisma</h1>
 <h3 align="center">A 4th year Information Technology Major in Networks Systems</h3>
 
