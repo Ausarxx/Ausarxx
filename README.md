@@ -5,6 +5,10 @@
 <h1 align="center">Hi 👋, I'm Rogin John Lluisma</h1>
 <h3 align="center">A 4th year Information Technology Major in Networks Systems</h3>
 
+<div align="center">
+  <img src="border.png" alt="border" width="1000">
+</div>
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://fb.com/papa.franku.papa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rogin john lluisma" height="30" width="40" /></a>
